@@ -1,6 +1,6 @@
 {
   "name": "@dloizides/design-tokens",
-  "version": "1.38.0",
+  "version": "1.39.0",
   "description": "Framework-agnostic design-token SOURCE for the dloizides.com portfolio. One typed token set per app (harbor / erevna / katalogos), seeded byte-for-byte from each app's CURRENT values, emitted in three forms from one source: CSS custom properties (:root) for the vanilla-JS Harbor console, a TenantThemeConfig-shaped JS/TS object for the RN-web apps, and a Tailwind preset for the DOM-React ThemeStudio. Values only, no components. Token names align with @dloizides/tenant-theme-web's TenantThemeConfig so per-tenant overrides layer cleanly.",
   "keywords": [
     "design-tokens",
