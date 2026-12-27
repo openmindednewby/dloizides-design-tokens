@@ -1,0 +1,258 @@
+[
+ {
+  "mode": "light",
+  "viewport": "360x640",
+  "target": "button",
+  "tag": "BUTTON",
+  "text": "Size md\nInert in the showcase",
+  "fv": true,
+  "outline": "auto 1px rgb(229, 151, 0) off 0px",
+  "boxShadow": "none",
+  "box": [
+   177,
+   414,
+   100,
+   48
+  ]
+ },
+ {
+  "mode": "light",
+  "viewport": "360x640",
+  "target": "input",
+  "tag": "INPUT",
+  "text": "Enter a name",
+  "fv": true,
+  "outline": "none 0px rgb(229, 151, 0) off 0px",
+  "boxShadow": "rgba(79, 91, 147, 0.16) 0px 0px 0px 3px",
+  "box": [
+   65,
+   435,
+   230,
+   48
+  ]
+ },
+ {
+  "mode": "light",
+  "viewport": "360x640",
+  "target": "payments-input",
+  "tag": "INPUT",
+  "text": "sk_live_...",
+  "fv": true,
+  "outline": "none 0px rgb(229, 151, 0) off 0px",
+  "boxShadow": "rgba(79, 91, 147, 0.16) 0px 0px 0px 3px",
+  "box": [
+   65,
+   326,
+   230,
+   48
+  ]
+ },
+ {
+  "mode": "light",
+  "viewport": "360x640",
+  "target": "payments-button",
+  "tag": "BUTTON",
+  "text": "Create a Stripe account\nOpens ",
+  "fv": true,
+  "outline": "auto 1px rgb(229, 151, 0) off 0px",
+  "boxShadow": "none",
+  "box": [
+   65,
+   533,
+   158.5,
+   44
+  ]
+ },
+ {
+  "mode": "light",
+  "viewport": "1280x800",
+  "target": "button",
+  "tag": "BUTTON",
+  "text": "Size md\nInert in the showcase",
+  "fv": true,
+  "outline": "auto 1px rgb(16, 16, 16) off 0px",
+  "boxShadow": "none",
+  "box": [
+   177,
+   356,
+   100,
+   48
+  ]
+ },
+ {
+  "mode": "light",
+  "viewport": "1280x800",
+  "target": "input",
+  "tag": "INPUT",
+  "text": "Enter a name",
+  "fv": true,
+  "outline": "none 0px rgb(16, 16, 16) off 0px",
+  "boxShadow": "rgba(79, 91, 147, 0.16) 0px 0px 0px 3px",
+  "box": [
+   65,
+   373,
+   1150,
+   48
+  ]
+ },
+ {
+  "mode": "light",
+  "viewport": "1280x800",
+  "target": "payments-input",
+  "tag": "INPUT",
+  "text": "sk_live_...",
+  "fv": true,
+  "outline": "none 0px rgb(16, 16, 16) off 0px",
+  "boxShadow": "rgba(79, 91, 147, 0.16) 0px 0px 0px 3px",
+  "box": [
+   65,
+   638,
+   640,
+   48
+  ]
+ },
+ {
+  "mode": "light",
+  "viewport": "1280x800",
+  "target": "payments-button",
+  "tag": "BUTTON",
+  "text": "Create a Stripe account\nOpens ",
+  "fv": true,
+  "outline": "auto 1px rgb(16, 16, 16) off 0px",
+  "boxShadow": "none",
+  "box": [
+   65,
+   431,
+   158.5,
+   44
+  ]
+ },
+ {
+  "mode": "dark",
+  "viewport": "360x640",
+  "target": "button",
+  "tag": "BUTTON",
+  "text": "Size md\nInert in the showcase",
+  "fv": true,
+  "outline": "auto 1px rgb(229, 151, 0) off 0px",
+  "boxShadow": "none",
+  "box": [
+   177,
+   414,
+   100,
+   48
+  ]
+ },
+ {
+  "mode": "dark",
+  "viewport": "360x640",
+  "target": "input",
+  "tag": "INPUT",
+  "text": "Enter a name",
+  "fv": true,
+  "outline": "none 0px rgb(229, 151, 0) off 0px",
+  "boxShadow": "rgba(79, 91, 147, 0.16) 0px 0px 0px 3px",
+  "box": [
+   65,
+   435,
+   230,
+   48
+  ]
+ },
+ {
+  "mode": "dark",
+  "viewport": "360x640",
+  "target": "payments-input",
+  "tag": "INPUT",
+  "text": "sk_live_...",
+  "fv": true,
+  "outline": "none 0px rgb(229, 151, 0) off 0px",
+  "boxShadow": "rgba(79, 91, 147, 0.16) 0px 0px 0px 3px",
+  "box": [
+   65,
+   326,
+   230,
+   48
+  ]
+ },
+ {
+  "mode": "dark",
+  "viewport": "360x640",
+  "target": "payments-button",
+  "tag": "BUTTON",
+  "text": "Create a Stripe account\nOpens ",
+  "fv": true,
+  "outline": "auto 1px rgb(229, 151, 0) off 0px",
+  "boxShadow": "none",
+  "box": [
+   65,
+   533,
+   158.5,
+   44
+  ]
+ },
+ {
+  "mode": "dark",
+  "viewport": "1280x800",
+  "target": "button",
+  "tag": "BUTTON",
+  "text": "Size md\nInert in the showcase",
+  "fv": true,
+  "outline": "auto 1px rgb(16, 16, 16) off 0px",
+  "boxShadow": "none",
+  "box": [
+   177,
+   356,
+   100,
+   48
+  ]
+ },
+ {
+  "mode": "dark",
+  "viewport": "1280x800",
+  "target": "input",
+  "tag": "INPUT",
+  "text": "Enter a name",
+  "fv": true,
+  "outline": "none 0px rgb(16, 16, 16) off 0px",
+  "boxShadow": "rgba(79, 91, 147, 0.16) 0px 0px 0px 3px",
+  "box": [
+   65,
+   373,
+   1150,
+   48
+  ]
+ },
+ {
+  "mode": "dark",
+  "viewport": "1280x800",
+  "target": "payments-input",
+  "tag": "INPUT",
+  "text": "sk_live_...",
+  "fv": true,
+  "outline": "none 0px rgb(16, 16, 16) off 0px",
+  "boxShadow": "rgba(79, 91, 147, 0.16) 0px 0px 0px 3px",
+  "box": [
+   65,
+   638,
+   640,
+   48
+  ]
+ },
+ {
+  "mode": "dark",
+  "viewport": "1280x800",
+  "target": "payments-button",
+  "tag": "BUTTON",
+  "text": "Create a Stripe account\nOpens ",
+  "fv": true,
+  "outline": "auto 1px rgb(16, 16, 16) off 0px",
+  "boxShadow": "none",
+  "box": [
+   65,
+   431,
+   158.5,
+   44
+  ]
+ }
+]
