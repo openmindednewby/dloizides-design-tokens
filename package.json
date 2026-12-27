@@ -14,11 +14,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/openmindednewby/design-tokens.git"
+    "url": "https://github.com/openmindednewby/dloizides-design-tokens.git"
   },
-  "homepage": "https://github.com/openmindednewby/design-tokens#readme",
+  "homepage": "https://github.com/openmindednewby/dloizides-design-tokens#readme",
   "bugs": {
-    "url": "https://github.com/openmindednewby/design-tokens/issues"
+    "url": "https://github.com/openmindednewby/dloizides-design-tokens/issues"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
