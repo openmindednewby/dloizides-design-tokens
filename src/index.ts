@@ -131,3 +131,5 @@ export { brandRoles, brandRolePairs } from './brandRoles';
 export type { BrandRoles, BrandRolePair } from './brandRoles';
 export { CONTROL_GAP_PX, CONTROL_HEIGHT_PX, CONTROL_ROW_BOX, CONTROL_ROW_PADDING_PX, CONTROL_ROW_PADDING_X_PX, CONTROL_SIZE, TAP_TARGET_PX } from './controlSize';
 export type { ControlSizeMetrics } from './controlSize';
+export { CHIP_HEIGHT_PX, CHIP_SIZE, chipPaddingVertical } from './chipSize';
+export type { ChipSizeMetrics } from './chipSize';

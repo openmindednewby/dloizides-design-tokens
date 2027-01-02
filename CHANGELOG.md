@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.40.0
+
+- New `CHIP_SIZE` / `CHIP_HEIGHT_PX` / `chipPaddingVertical(bordered)`: the one chip box (23 px high, 12 px text on a 17 px line, 10 px side padding, fully round, 1 px border) for every chip, pill and badge.
+- Chip height changes to 23 px / 12 px text (CHIP-TOKEN-1): sight each app after its bump.
+
 ## 1.39.0
 
 - Neutral preset names (breaking): `HARBOR_TOKENS`, `HARBOR_CSS_VAR_NAMES`, `BRONZE_TOKENS`, `BRONZE_APP_TOKENS`, `BRONZE_CSS_VAR_NAMES`, `BRONZE_CSS_VARS`, `MODULE_COLORS`, `MODULE_SURFACE_COLORS` and the `ModuleColor` type; `PRESETS` keys and preset ids `harbor`, `bronze`, `bronze-app`. Values and CSS variable names are unchanged.
